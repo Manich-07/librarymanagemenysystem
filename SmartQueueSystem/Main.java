@@ -69,7 +69,7 @@ public class Main {
                 case 7:
                     System.out.println("Thank you for using Smart Queue Management!");
                     break;
-                case 7:
+                case 8:
                     System.out.println("Thank you for using manikanta's Smart Queue Management!");
                     break;
                 
