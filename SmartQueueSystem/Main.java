@@ -68,9 +68,7 @@ public class Main {
                 case 7:
                     System.out.println("Thank you for using Smart Queue Management!");
                     break;
-                case 8:
-                    System.out.println("Thank you for using mani's Smart Queue Management!");
-                    break;
+                
                 default:
                     System.out.println("Invalid choice. Try again.");
             }
