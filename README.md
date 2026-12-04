@@ -18,6 +18,19 @@ project-folder/
 
 The Java files are in the default package to keep the first project easy to compile and run.
 
+
+# Library Management System
+
+## Features
+- Add Books
+- Manage Students
+- Issue Books
+- Return Books
+- Manage Librarians
+
+Updated directly from GitHub website.
+
+
 ## Classes and OOP concepts
 
 ### `Book`
