@@ -16,7 +16,7 @@ public class Main {
             System.out.println("5. View Current Token");
             System.out.println("6. Generate Report");
             System.out.println("7. Exit");
-            System.out.println("8. Message");
+          
             System.out.print("Enter your choice: ");
 
             while (!sc.hasNextInt()) {
