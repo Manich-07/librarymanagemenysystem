@@ -16,6 +16,7 @@ public class Main {
             System.out.println("5. View Current Token");
             System.out.println("6. Generate Report");
             System.out.println("7. Exit");
+            System.out.println("8. msg");
           
             System.out.print("Enter your choice: ");
 
@@ -67,6 +68,9 @@ public class Main {
                     break;
                 case 7:
                     System.out.println("Thank you for using Smart Queue Management!");
+                    break;
+                case 7:
+                    System.out.println("Thank you for using manikanta's Smart Queue Management!");
                     break;
                 
                 default:
