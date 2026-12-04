@@ -50,4 +50,3 @@ public class Book {
                 + " | Author: " + author + " | Status: " + status;
     }
 }
-#maniiiiiii
