@@ -30,7 +30,7 @@ public class Book {
     public String getAuthor() {
         return author;
     }
-
+#maniiiiiiiiii
     public void setAuthor(String author) {
         this.author = author;
     }
